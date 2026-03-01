@@ -56,7 +56,3 @@ If you wish to run this project locally on your machine:
 - **Data Protection**: Unauthenticated users are completely blocked from writing or manipulating data by Firestore Security Rules (`firestore.rules`). Users can only query and delete their own RSVPs.
 
 ---
-
-## 🔗 Additional Resources
-- Problem Statement: Problem Statement 4 — Community Event Discovery Platform (Solasta 2026)
-- Database schema and configuration details can be found in `FIREBASE_SETUP.md`.
